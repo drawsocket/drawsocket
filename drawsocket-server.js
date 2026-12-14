@@ -35,7 +35,6 @@ process.env.NODE_ENV = "production";
 const fs = require('fs');
 const express = require('express');
 const http = require('http');
-const bodyParser = require('body-parser');
 const compression = require('compression');
 const WebSocket = require('ws');
 
@@ -114,8 +113,6 @@ function initPaths()
     }
     
     app.use( compression() );
-    
-    app.use(bodyParser.urlencoded({ extended: true }));
     
     // these files are in the package not the user root_path
     let modules_path = path.normalize( path.isAbsolute(params.node_path) ? params.node_path : path.resolve('./', params.node_path) );
