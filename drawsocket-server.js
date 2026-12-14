@@ -150,18 +150,7 @@ function initPaths()
         }
         
     });
-    
-    
-    app.get('/', (req, res) => {
-        post('express connection ' + req + ' ' + res);
-    });
-    
-    
-    app.post('/form-post', (request, response) => {
-        outlet(request.body);
-        return response.send(request.body);
-    });
-    
+
 }
 
 
