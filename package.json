@@ -3,6 +3,12 @@
   "version": "0.0.59",
   "description": "server for synchronized browser display",
   "main": "drawsocket-server.js",
+  "files": [
+    "drawsocket-*.js",
+    "lib/",
+    "example/",
+    "test/"
+  ],
   "scripts": {
     "start": "node .",
     "test": "node --test --test-concurrency=1 test/*.test.js"
